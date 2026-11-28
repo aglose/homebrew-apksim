@@ -3,12 +3,12 @@
 # The `tap` job in .github/workflows/release.yml fills in the version and checksum when a release is published
 # and pushes the result to the tap as Casks/greenroom.rb; this copy is the template.
 cask "greenroom" do
-  version "0.19.0"
-  sha256 "7393a36c8dde0db3c4008364b093fef8aabfd4a841dc57377ec50b09d47b0b13"
+  version "0.20.0"
+  sha256 "4f2fb910303b9be2fe6404c9ca131da4c1e22d795ac83d9ecf57893e371760a3"
 
   url "https://github.com/aglose/greenroom/releases/download/v#{version}/Greenroom-#{version}.dmg"
   name "Greenroom"
-  desc "Run and compare Android apps without an emulator"
+  desc "Workbench where coding agents run and verify Android apps, with no emulator"
   homepage "https://github.com/aglose/greenroom"
 
   # The app updates itself (Sparkle, from the newest published release), so brew upgrade leaves it alone.

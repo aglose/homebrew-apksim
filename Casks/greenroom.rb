@@ -3,8 +3,8 @@
 # The `tap` job in .github/workflows/release.yml fills in the version and checksum when a release is published
 # and pushes the result to the tap as Casks/greenroom.rb; this copy is the template.
 cask "greenroom" do
-  version "0.31.0"
-  sha256 "7927c501ce6a099fe9efec1ae4619b96f979b200d2f117bc2a13b6d5ad6df485"
+  version "0.32.0"
+  sha256 "50f0e924cd720548875af9e2ec7f5e9d9b56d0c460358ea2811120ddda36c8df"
 
   url "https://github.com/aglose/greenroom/releases/download/v#{version}/Greenroom-#{version}.dmg"
   name "Greenroom"

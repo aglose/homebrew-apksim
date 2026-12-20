@@ -5,8 +5,8 @@
 # A cask rather than a formula: the release is prebuilt and self-contained (its own JDK 24 runtime, libraries and
 # native code), and Homebrew installs a formula without a bottle only with up-to-date Command Line Tools.
 cask "apksim" do
-  version "0.97.0"
-  sha256 "6dbb29423655324ae66b9351078aed1b20eb31029ebf9ebb3c5fb52bbc7c564a"
+  version "0.98.0"
+  sha256 "4e94550605c477a94712a79fe40b69b708c5409afc049030d32d86f5b8b985bd"
 
   url "https://github.com/aglose/apksim/releases/download/v#{version}/apksim-#{version}-macos-arm64.tar.gz"
   name "apksim"

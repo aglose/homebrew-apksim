@@ -3,9 +3,12 @@
 Homebrew tap for [apksim](https://apksim.dev/), an open-source Android simulator: it runs unmodified Android APKs on an Apple Silicon Mac as one process, with no emulator or VM.
 
 ```bash
-brew tap aglose/apksim
-brew trust aglose/apksim    # Homebrew 7 loads casks only from taps you trust
-brew install apksim
+brew install aglose/apksim/apksim
+```
+
+Homebrew asks once to trust this cask. Then run an APK:
+
+```bash
 apksim app.apk
 ```
 

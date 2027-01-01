@@ -5,8 +5,8 @@
 # A cask rather than a formula: it needs Robolectric's prebuilt native libraries (libandroid_runtime.dylib, built
 # inside an AOSP checkout), which homebrew/core does not take, and opens a native window.
 cask "apksim" do
-  version "0.111.0"
-  sha256 "339b1fce91754d24dacecdd5472a5cc948f9ffb24c87612ed506c716337c8ec8"
+  version "0.112.0"
+  sha256 "4855945df8fe340233fa1f616b961f3a52d3dae9ba984f8f7242d5a62463dc27"
 
   url "https://github.com/aglose/apksim/releases/download/v#{version}/apksim-#{version}-macos-arm64.tar.gz"
   name "apksim"
